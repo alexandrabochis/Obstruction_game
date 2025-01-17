@@ -17,11 +17,11 @@ class GameTest(unittest.TestCase):
         ob = ObstructionBoard(3, 3)
         og = ObstructionGame(ob)
         og.computer()
-        assert ob.get_data[1][1] != 'O'
+        assert ob.get_data[1][1] == 'O'
 
 
     def test_stratedy(self):
-        ob = ObstructionBoard(3, 4)
+        ob = ObstructionBoard(3, 3)
         cs = ComputerStrategy()
         cs_V1 = cs.play(ob)
         cs_V2 = cs.play(ob)
@@ -33,4 +33,4 @@ class GameTest(unittest.TestCase):
         og.human(1, 1)
         og.computer()
         assert(ob.get_data[1][3] == 'O')
-        print(ob)
+        #print(ob)
